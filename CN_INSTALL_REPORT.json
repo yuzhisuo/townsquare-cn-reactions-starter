@@ -1,0 +1,13 @@
+{
+  "roles_translated": 129,
+  "roles_missing": 1,
+  "fabled_translated": 13,
+  "fabled_missing": 0,
+  "jinxes_translated": 49,
+  "ui_replacements": 158,
+  "ui_optional_misses": [
+    "public/index.html: <html lang=\"en\">",
+    "public/index.html: A free, virtual Blood on the Clocktower Town Squar"
+  ],
+  "translation_source": "https://raw.githubusercontent.com/ThePandemoniumInstitute/botc-translations/main/game/zh_Hans.json"
+}

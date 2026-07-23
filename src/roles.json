@@ -1,0 +1,1924 @@
+[
+  {
+    "id": "washerwoman",
+    "name": "洗衣妇",
+    "edition": "tb",
+    "team": "townsfolk",
+    "firstNight": 33,
+    "firstNightReminder": "指向标记有“镇民”和“错误”的玩家。将标记有“镇民”的玩家标记展示给洗衣妇。",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "镇民",
+      "错误"
+    ],
+    "setup": false,
+    "ability": "在你的首个夜晚，你会得知两名玩家和一个镇民角色：这两名玩家之一是该角色。"
+  },
+  {
+    "id": "librarian",
+    "name": "图书管理员",
+    "edition": "tb",
+    "team": "townsfolk",
+    "firstNight": 34,
+    "firstNightReminder": "将有“外来者”的玩家的角色标记展示给图书管理员。并指向标记有“外来者”和“错误”的玩家。",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "外来者",
+      "错误"
+    ],
+    "setup": false,
+    "ability": "在你的首个夜晚，你会得知两名玩家和一个外来者角色：这两名玩家之一是该角色（或者你会得知没有外来者在场。）"
+  },
+  {
+    "id": "investigator",
+    "name": "调查员",
+    "edition": "tb",
+    "team": "townsfolk",
+    "firstNight": 35,
+    "firstNightReminder": "将标记有“爪牙”的玩家的角色标记展示给调查员。并指向标记有“爪牙”和“错误”的玩家。",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "爪牙",
+      "错误"
+    ],
+    "setup": false,
+    "ability": "在你的首个夜晚，你会得知两名玩家和一个爪牙角色：这两名玩家之一是该角色。"
+  },
+  {
+    "id": "chef",
+    "name": "厨师",
+    "edition": "tb",
+    "team": "townsfolk",
+    "firstNight": 36,
+    "firstNightReminder": "用手势比划场上互为邻座的邪恶玩家有多少对（0，1，2，等等）。",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "在你的首个夜晚，你会得知场上邻座的邪恶玩家有多少对。"
+  },
+  {
+    "id": "empath",
+    "name": "共情者",
+    "edition": "tb",
+    "team": "townsfolk",
+    "firstNight": 37,
+    "firstNightReminder": "用手势比划与他邻近的邪恶玩家数量（0，1，或2）。",
+    "otherNight": 53,
+    "otherNightReminder": "用手势比划与他邻近的邪恶玩家数量（0，1，或2）。",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个夜晚，你会得知与你邻近的两名存活的玩家中邪恶玩家的数量。"
+  },
+  {
+    "id": "fortuneteller",
+    "name": "占卜师",
+    "edition": "tb",
+    "team": "townsfolk",
+    "firstNight": 38,
+    "firstNightReminder": "占卜师选择两名玩家。如果有恶魔点头表示“是”。（或有“干扰项”）。",
+    "otherNight": 54,
+    "otherNightReminder": "占卜师选择两名玩家。如果有恶魔点头表示“是”。（或有“干扰项”）。",
+    "reminders": [
+      "干扰项"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，你要选择两名玩家：你会得知他们之中是否有恶魔。会有一名善良玩家始终被你的能力当作恶魔。"
+  },
+  {
+    "id": "undertaker",
+    "name": "送葬者",
+    "edition": "tb",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 55,
+    "otherNightReminder": "展示被标记了“死于今日”的角色标记。",
+    "reminders": [
+      "Executed"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你会得知今天白天死于处决的玩家的角色。"
+  },
+  {
+    "id": "monk",
+    "name": "僧侣",
+    "edition": "tb",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 12,
+    "otherNightReminder": "僧侣选择一名玩家。【放置提示标记】",
+    "reminders": [
+      "庇护"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你要选择除你以外的一名玩家：当晚恶魔的负面能力对他无效。"
+  },
+  {
+    "id": "ravenkeeper",
+    "name": "守鸦人",
+    "edition": "tb",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 52,
+    "otherNightReminder": "如果守鸦人在夜晚死去，唤醒他。让守鸦人指向任意一名玩家。对守鸦人展示那名玩家的角色标记。",
+    "reminders": [],
+    "setup": false,
+    "ability": "如果你在夜晚死亡，你会被唤醒，然后你要选择一名玩家：你会得知他的角色。"
+  },
+  {
+    "id": "virgin",
+    "name": "贞洁者",
+    "edition": "tb",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "失去能力"
+    ],
+    "setup": false,
+    "ability": "当你首次被提名时，如果提名你的玩家是镇民，他立刻被处决。"
+  },
+  {
+    "id": "slayer",
+    "name": "猎手",
+    "edition": "tb",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "失去能力"
+    ],
+    "setup": false,
+    "ability": "每局游戏限一次，你可以在白天时公开选择一名玩家：如果他是恶魔，他死亡。"
+  },
+  {
+    "id": "soldier",
+    "name": "士兵",
+    "edition": "tb",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "恶魔的负面能力对你无效。"
+  },
+  {
+    "id": "mayor",
+    "name": "镇长",
+    "edition": "tb",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "如果只有三名玩家存活且白天没有人被处决，你的阵营获胜。如果你在夜晚即将死亡，可能会有一名其他玩家代替你死亡。"
+  },
+  {
+    "id": "butler",
+    "name": "管家",
+    "edition": "tb",
+    "team": "outsider",
+    "firstNight": 39,
+    "firstNightReminder": "管家选择一名玩家。reminder:",
+    "otherNight": 67,
+    "otherNightReminder": "管家选择一名玩家。reminder:",
+    "reminders": [
+      "主人"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，你要选择除你以外的一名玩家：明天白天，只有他投票时你才能投票。"
+  },
+  {
+    "id": "drunk",
+    "name": "酒鬼",
+    "edition": "tb",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "remindersGlobal": [
+      "醉酒"
+    ],
+    "setup": true,
+    "ability": "你不知道你是酒鬼。你以为你是一个镇民角色，但其实你不是。"
+  },
+  {
+    "id": "recluse",
+    "name": "陌客",
+    "edition": "tb",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "你可能会被当作邪恶阵营、爪牙角色或恶魔角色，即使你已死亡。"
+  },
+  {
+    "id": "saint",
+    "name": "圣徒",
+    "edition": "tb",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "如果你死于处决，你的阵营落败。"
+  },
+  {
+    "id": "poisoner",
+    "name": "投毒者",
+    "edition": "tb",
+    "team": "minion",
+    "firstNight": 17,
+    "firstNightReminder": "投毒者选择一名玩家。【放置提示标记】",
+    "otherNight": 7,
+    "otherNightReminder": "投毒者选择一名玩家。【放置提示标记】",
+    "reminders": [
+      "中毒"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，你要选择一名玩家：他在当晚和明天白天中毒。"
+  },
+  {
+    "id": "spy",
+    "name": "间谍",
+    "edition": "tb",
+    "team": "minion",
+    "firstNight": 49,
+    "firstNightReminder": "让间谍按自己意愿的时长来查看魔典。",
+    "otherNight": 68,
+    "otherNightReminder": "让间谍按自己意愿的时长来查看魔典。",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个夜晚，你能查看魔典。你可能会被当作善良阵营、镇民角色或外来者角色，即使你已死亡。"
+  },
+  {
+    "id": "scarletwoman",
+    "name": "红唇女郎",
+    "edition": "tb",
+    "team": "minion",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 19,
+    "otherNightReminder": "如果红唇女郎今天成功变成了恶魔，向她展示“你是”信息标记，然后向她展示恶魔角色标记。",
+    "reminders": [
+      "Demon"
+    ],
+    "setup": false,
+    "ability": "如果大于等于五名玩家存活时（旅行者不计算在内）恶魔死亡，你变成那个恶魔。"
+  },
+  {
+    "id": "baron",
+    "name": "男爵",
+    "edition": "tb",
+    "team": "minion",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": true,
+    "ability": "会有额外的外来者在场。[+2 外来者]"
+  },
+  {
+    "id": "imp",
+    "name": "小恶魔",
+    "edition": "tb",
+    "team": "demon",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 24,
+    "otherNightReminder": "小恶魔选择一名玩家。【放置提示标记】如果小恶魔选择在夜里自杀，让小恶魔重新入睡。用多出来的小恶魔标记替换一名存活的爪牙玩家的角色标记，让那名玩家的角色改变为小恶魔。唤醒新的小恶魔，向他展示“你是”信息标记，然后向他展示小恶魔角色标记。",
+    "reminders": [
+      "死亡"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你要选择一名玩家：他死亡。如果你以这种方式自杀，一名爪牙会变成小恶魔。"
+  },
+  {
+    "id": "bureaucrat",
+    "name": "官员",
+    "edition": "tb",
+    "team": "traveler",
+    "firstNight": 1,
+    "firstNightReminder": "官员选择一名玩家。【放置提示标记】",
+    "otherNight": 1,
+    "otherNightReminder": "官员选择一名玩家。【放置提示标记】",
+    "reminders": [
+      "3票"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，你要选择除你以外的一名玩家：明天白天，他的投票算作三票。"
+  },
+  {
+    "id": "thief",
+    "name": "窃贼",
+    "edition": "tb",
+    "team": "traveler",
+    "firstNight": 1,
+    "firstNightReminder": "窃贼选择一名玩家。【放置提示标记】",
+    "otherNight": 1,
+    "otherNightReminder": "窃贼选择一名玩家。【放置提示标记】",
+    "reminders": [
+      "负票"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，你要选择除你以外的一名玩家：明天白天他的投票会被算作负数。"
+  },
+  {
+    "id": "gunslinger",
+    "name": "枪手",
+    "edition": "tb",
+    "team": "traveler",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个白天，当首次投票被统计后，你可以选择一名刚投过票的玩家：他死亡。"
+  },
+  {
+    "id": "scapegoat",
+    "name": "替罪羊",
+    "edition": "tb",
+    "team": "traveler",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "如果你的阵营的一名玩家被处决，你可能会代替他被处决。"
+  },
+  {
+    "id": "beggar",
+    "name": "乞丐",
+    "edition": "tb",
+    "team": "traveler",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "你只能使用投票标记才能投票。死亡的玩家可以将他的投票标记给你，如果他这么做，你会得知他的阵营。你不会中毒和醉酒。"
+  },
+  {
+    "id": "grandmother",
+    "name": "祖母",
+    "edition": "bmr",
+    "team": "townsfolk",
+    "firstNight": 40,
+    "firstNightReminder": "向祖母展示标有“孙子”的玩家的角色标记，然后指向该名“孙子”玩家。",
+    "otherNight": 51,
+    "otherNightReminder": "如果恶魔杀死了“孙子”，祖母死亡。【放置提示标记】",
+    "reminders": [
+      "孙子"
+    ],
+    "setup": false,
+    "ability": "在你的首个夜晚，你会得知一名善良玩家和他的角色。如果恶魔杀死了他，你也会死亡。"
+  },
+  {
+    "id": "sailor",
+    "name": "水手",
+    "edition": "bmr",
+    "team": "townsfolk",
+    "firstNight": 11,
+    "firstNightReminder": "水手选择一名存活玩家。【放置提示标记】",
+    "otherNight": 4,
+    "otherNightReminder": "水手选择一名存活玩家。【放置提示标记】",
+    "reminders": [
+      "醉酒"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，你要选择一名存活的玩家：你或他之一会醉酒直到下个黄昏。你不会死亡。"
+  },
+  {
+    "id": "chambermaid",
+    "name": "侍女",
+    "edition": "bmr",
+    "team": "townsfolk",
+    "firstNight": 51,
+    "firstNightReminder": "侍女指向除自己外任意两名存活的玩家。用手势向侍女比划出所选角色中当晚被唤醒过的数量（0，1，或2）。",
+    "otherNight": 70,
+    "otherNightReminder": "侍女指向除自己外任意两名存活的玩家。用手势向侍女比划出所选角色中当晚被唤醒过的数量（0，1，或2）。",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个夜晚，你要选择除你以外的两名存活的玩家：你会得知他们中有几人在当晚因其自身能力而被唤醒。"
+  },
+  {
+    "id": "exorcist",
+    "name": "驱魔人",
+    "edition": "bmr",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 21,
+    "otherNightReminder": "驱魔人选择一名玩家。【放置提示标记】 让驱魔人重新入睡。如果驱魔人选择了恶魔，唤醒恶魔。向恶魔展示“该角色的能力对你生效”信息标记以及驱魔人角色标记，然后指向驱魔人玩家。",
+    "reminders": [
+      "被选择"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你要选择一名玩家（与上个夜晚不同）：如果你选中了恶魔，他会得知你是驱魔人，但他当晚不会因其自身能力而被唤醒。"
+  },
+  {
+    "id": "innkeeper",
+    "name": "旅店老板",
+    "edition": "bmr",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 9,
+    "otherNightReminder": "旅店老板选择任意两名玩家。 【放置提示标记】 【放置提示标记】 【放置提示标记】",
+    "reminders": [
+      "庇护",
+      "醉酒"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你要选择两名玩家：他们当晚不会死亡，但其中一人会醉酒到下个黄昏。"
+  },
+  {
+    "id": "gambler",
+    "name": "赌徒",
+    "edition": "bmr",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 10,
+    "otherNightReminder": "赌徒选择一名玩家&一个角色。【放置提示标记】",
+    "reminders": [
+      "死亡"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你要选择一名玩家并猜测该玩家的角色：如果你猜错了，你会死亡。"
+  },
+  {
+    "id": "gossip",
+    "name": "造谣者",
+    "edition": "bmr",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 38,
+    "otherNightReminder": "如果今天白天造谣者发表了一个明确且正确的公开声明，说书人选择任意一名玩家死亡。【放置提示标记】",
+    "reminders": [
+      "死亡"
+    ],
+    "setup": false,
+    "ability": "每个白天，你可以公开发表一个声明。如果该声明正确，在当晚会有一名玩家死亡。"
+  },
+  {
+    "id": "courtier",
+    "name": "侍臣",
+    "edition": "bmr",
+    "team": "townsfolk",
+    "firstNight": 19,
+    "firstNightReminder": "侍臣可以选择一个角色【放置提示标记】 【放置提示标记】",
+    "otherNight": 8,
+    "otherNightReminder": "侍臣可以选择一个角色【放置提示标记】 【放置提示标记】",
+    "reminders": [
+      "醉酒3",
+      "醉酒2",
+      "醉酒1",
+      "失去能力"
+    ],
+    "setup": false,
+    "ability": "每局游戏限一次，在夜晚时，你可以选择一个角色：如果该角色在场，该角色之一从当晚开始醉酒三天三夜。"
+  },
+  {
+    "id": "professor",
+    "name": "教授",
+    "edition": "bmr",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 43,
+    "otherNightReminder": "教授可以一名已死亡的玩家。【放置提示标记】 【放置提示标记】",
+    "reminders": [
+      "复活",
+      "失去能力"
+    ],
+    "setup": false,
+    "ability": "每局游戏限一次，在夜晚时*，你可以选择一名死亡的玩家：如果他是镇民，你会将他起死回生。"
+  },
+  {
+    "id": "minstrel",
+    "name": "吟游诗人",
+    "edition": "bmr",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "Everyone drunk"
+    ],
+    "setup": false,
+    "ability": "当一名爪牙死于处决时，除了你和旅行者以外的所有其他玩家醉酒直到明天黄昏。"
+  },
+  {
+    "id": "tealady",
+    "name": "茶艺师",
+    "edition": "bmr",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "不会死亡"
+    ],
+    "setup": false,
+    "ability": "如果与你邻近的两名存活的玩家是善良的，他们不会死亡。"
+  },
+  {
+    "id": "pacifist",
+    "name": "和平主义者",
+    "edition": "bmr",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "被处决的善良玩家可能不会死亡。"
+  },
+  {
+    "id": "fool",
+    "name": "弄臣",
+    "edition": "bmr",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "失去能力"
+    ],
+    "setup": false,
+    "ability": "当你首次将要死亡时，你不会死亡。"
+  },
+  {
+    "id": "tinker",
+    "name": "修补匠",
+    "edition": "bmr",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 49,
+    "otherNightReminder": "修补匠可能死亡。【放置提示标记】",
+    "reminders": [
+      "死亡"
+    ],
+    "setup": false,
+    "ability": "你随时可能死亡。"
+  },
+  {
+    "id": "moonchild",
+    "name": "月之子",
+    "edition": "bmr",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 50,
+    "otherNightReminder": "如果月之子所选玩家是善良的，他死亡。【放置提示标记】",
+    "reminders": [
+      "死亡"
+    ],
+    "setup": false,
+    "ability": "当你得知你死亡时，你要公开选择一名存活的玩家。如果他是善良的，在当晚他会死亡。"
+  },
+  {
+    "id": "goon",
+    "name": "莽夫",
+    "edition": "bmr",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "醉酒"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，首个使用其自身能力选择了你的玩家会醉酒直到下个黄昏。你会转变为他的阵营。"
+  },
+  {
+    "id": "lunatic",
+    "name": "疯子",
+    "edition": "bmr",
+    "team": "outsider",
+    "firstNight": 8,
+    "firstNightReminder": "如果有七名或更多玩家，唤醒疯子，如同他是恶魔一般进行行动。向疯子展示“他们是你的爪牙”信息标记并指向若干名玩家，数量等同于在场的爪牙数量。向疯子展示任意三个善良角色标记作为他的“伪装”。让疯子重新入睡。唤醒恶魔。向恶魔展示“你是”信息标记，然后是他的恶魔角色标记。向恶魔展示“这名玩家是”信息标记，然后是疯子角色标记，然后指向疯子玩家。",
+    "otherNight": 20,
+    "otherNightReminder": "如果疯子以为的恶魔会在当晚行动，唤醒疯子，并让他以恶魔的方式行动。让疯子重新入睡。唤醒真正的恶魔，指向疯子玩家，向真正的恶魔展示疯子标记，然后指向疯子选择的玩家。",
+    "reminders": [
+      "Attack 1",
+      "Attack 2",
+      "Attack 3"
+    ],
+    "setup": false,
+    "ability": "你以为你是一个恶魔，但其实你不是。恶魔知道你是疯子以及你在每个夜晚选择了哪些玩家。"
+  },
+  {
+    "id": "godfather",
+    "name": "教父",
+    "edition": "bmr",
+    "team": "minion",
+    "firstNight": 21,
+    "firstNightReminder": "展示所有在场的外来者的角色标记。",
+    "otherNight": 37,
+    "otherNightReminder": "如果一名外来者在白天死亡，让教父选择一名玩家。【放置提示标记】",
+    "reminders": [
+      "死于今日",
+      "死亡"
+    ],
+    "setup": true,
+    "ability": "在你的首个夜晚，你会得知有哪些外来者角色在场。如果有外来者在白天死亡，你会在当晚被唤醒并且你要选择一名玩家：他死亡。[-1或+1外来者]"
+  },
+  {
+    "id": "devilsadvocate",
+    "name": "魔鬼代言人",
+    "edition": "bmr",
+    "team": "minion",
+    "firstNight": 22,
+    "firstNightReminder": "魔鬼代言人选择一名存活玩家。【放置提示标记】",
+    "otherNight": 13,
+    "otherNightReminder": "魔鬼代言人选择一名存活玩家。【放置提示标记】",
+    "reminders": [
+      "处决不死"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，你要选择一名存活的玩家（与上个夜晚不同）：如果明天白天他被处决，他不会死亡。"
+  },
+  {
+    "id": "assassin",
+    "name": "刺客",
+    "edition": "bmr",
+    "team": "minion",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 36,
+    "otherNightReminder": "刺客可以选择一名玩家。【放置提示标记】 【放置提示标记】",
+    "reminders": [
+      "死亡",
+      "失去能力"
+    ],
+    "setup": false,
+    "ability": "每局游戏限一次，在夜晚时*，你可以选择一名玩家：他死亡，即使因为任何原因让他不会死亡。"
+  },
+  {
+    "id": "mastermind",
+    "name": "主谋",
+    "edition": "bmr",
+    "team": "minion",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "如果恶魔因为死于处决而因此导致游戏结束时，再额外进行一个夜晚和一个白天。在那个白天如果有玩家被处决，他的阵营落败。"
+  },
+  {
+    "id": "zombuul",
+    "name": "僵怖",
+    "edition": "bmr",
+    "team": "demon",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 25,
+    "otherNightReminder": "如果今天有玩家死亡，僵怖选择一名玩家。【放置提示标记】",
+    "reminders": [
+      "死于今日",
+      "死亡"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，如果今天白天没有人死亡，你会被唤醒并要选择一名玩家：他死亡。当你首次死亡后，你仍存活，但会被当作死亡。"
+  },
+  {
+    "id": "pukka",
+    "name": "普卡",
+    "edition": "bmr",
+    "team": "demon",
+    "firstNight": 28,
+    "firstNightReminder": "普卡选择一名玩家。【放置提示标记】",
+    "otherNight": 26,
+    "otherNightReminder": "普卡选择一名玩家。【放置提示标记】之前因普卡中毒的玩家死亡，随后恢复健康。【放置提示标记】",
+    "reminders": [
+      "中毒",
+      "死亡"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，你要选择一名玩家：他中毒。上个因你的能力中毒的玩家会死亡并恢复健康。"
+  },
+  {
+    "id": "shabaloth",
+    "name": "沙巴洛斯",
+    "edition": "bmr",
+    "team": "demon",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 27,
+    "otherNightReminder": "上一晚被沙巴洛斯选中的玩家可能会被反刍。【放置提示标记】沙巴洛斯选择两名玩家。 【放置提示标记】 【放置提示标记】",
+    "reminders": [
+      "死亡",
+      "复活"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你要选择两名玩家：他们死亡。你上个夜晚选择过且当前死亡的玩家之一可能会被你反刍。"
+  },
+  {
+    "id": "po",
+    "name": "珀",
+    "edition": "bmr",
+    "team": "demon",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 28,
+    "otherNightReminder": "珀可以选择一名玩家或在上一晚未选择任何玩家的情况下选择三名玩家。【放置提示标记】 或者 【放置提示标记】 【放置提示标记】 【放置提示标记】",
+    "reminders": [
+      "死亡",
+      "攻击三次"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你可以选择一名玩家：他死亡。如果你上次选择时没有选择任何玩家，当晚你要选择三名玩家：他们死亡。"
+  },
+  {
+    "id": "apprentice",
+    "name": "学徒",
+    "edition": "bmr",
+    "team": "traveler",
+    "firstNight": 1,
+    "firstNightReminder": "向学徒展示“你是”信息标记，然后展示一个镇民或爪牙的角色标记。在魔典上，将学徒的角色标记替换为刚刚展示的角色标记，并放置“是学徒”提示标记。",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "是学徒"
+    ],
+    "setup": false,
+    "ability": "在你的首个夜晚，如果你是善良的，你会获得一个镇民角色的能力；如果你是邪恶的，你会获得一个爪牙角色的能力。"
+  },
+  {
+    "id": "matron",
+    "name": "女舍监",
+    "edition": "bmr",
+    "team": "traveler",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个白天，你可以选择至多三对玩家交换座位。玩家不能离开座位私聊。"
+  },
+  {
+    "id": "judge",
+    "name": "法官",
+    "edition": "bmr",
+    "team": "traveler",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "失去能力"
+    ],
+    "setup": false,
+    "ability": "每局游戏限一次，如果其他玩家发起了提名，你可以选择让本次提名直接执行处决或让投票无效。"
+  },
+  {
+    "id": "bishop",
+    "name": "主教",
+    "edition": "bmr",
+    "team": "traveler",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "提名善良方",
+      "提名邪恶方"
+    ],
+    "setup": false,
+    "ability": "只有说书人可以发起提名。每个白天说书人至少要提名一名你对立阵营的玩家。"
+  },
+  {
+    "id": "voudon",
+    "name": "巫毒师",
+    "edition": "bmr",
+    "team": "traveler",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "只有你和死亡的玩家可以投票，且投票不需要使用投票标记。忽略票数需要过半的要求。"
+  },
+  {
+    "id": "clockmaker",
+    "name": "钟表匠",
+    "edition": "snv",
+    "team": "townsfolk",
+    "firstNight": 41,
+    "firstNightReminder": "用手势比划数字来表示恶魔与爪牙之间最近的距离(1，2，3等）。",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "在你的首个夜晚，你会得知恶魔与爪牙之间最近的距离。"
+  },
+  {
+    "id": "dreamer",
+    "name": "筑梦师",
+    "edition": "snv",
+    "team": "townsfolk",
+    "firstNight": 42,
+    "firstNightReminder": "筑梦师选择一名玩家。展示一个善良角色和一个邪恶角色的角色标记，其中一个是该玩家的角色。",
+    "otherNight": 56,
+    "otherNightReminder": "筑梦师选择一名玩家。展示一个善良角色和一个邪恶角色的角色标记，其中一个是该玩家的角色。",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个夜晚，你要选择除你及旅行者以外的一名玩家：你会得知一个善良角色和一个邪恶角色，该玩家是其中一个角色。"
+  },
+  {
+    "id": "snakecharmer",
+    "name": "舞蛇人",
+    "edition": "snv",
+    "team": "townsfolk",
+    "firstNight": 20,
+    "firstNightReminder": "舞蛇人选择一名玩家。如果被选择的玩家是恶魔，展示“你是”信息标记、向下的大拇指、 “你是”信息标记、然后是恶魔的角色标记。让旧舞蛇人重新入睡。唤醒旧的恶魔并依次向他展示“你是”信息标记、向上的大拇指、“你是”信息标记、然后是舞蛇人的角色标记。【放置提示标记】",
+    "otherNight": 11,
+    "otherNightReminder": "舞蛇人选择一名玩家。如果被选择的玩家是恶魔，展示“你是”信息标记、向下的大拇指、 “你是”信息标记、然后是恶魔的角色标记。让旧舞蛇人重新入睡。唤醒旧的恶魔并依次向他展示“你是”信息标记、向上的大拇指、“你是”信息标记、然后是舞蛇人的角色标记。【放置提示标记】",
+    "reminders": [
+      "中毒"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，你要选择一名存活的玩家：如果你选中了恶魔，你和他交换角色和阵营，然后他中毒。"
+  },
+  {
+    "id": "mathematician",
+    "name": "数学家",
+    "edition": "snv",
+    "team": "townsfolk",
+    "firstNight": 52,
+    "firstNightReminder": "用手势比划数字（0，1，2 等）。",
+    "otherNight": 71,
+    "otherNightReminder": "用手势比划数字（0，1，2 等）。",
+    "reminders": [
+      "未正常生效"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，你会得知有多少名玩家的能力因为其他角色的能力而未正常生效。（从上个黎明到你被唤醒时）"
+  },
+  {
+    "id": "flowergirl",
+    "name": "卖花女孩",
+    "edition": "snv",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 57,
+    "otherNightReminder": "果卖花女孩被标记为“恶魔未投票”，摇头告知否。如果卖花女孩被标记为“恶魔已投票”，点头告知是。",
+    "reminders": [
+      "恶魔已投票",
+      "恶魔未投票"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你会得知在今天白天时是否有恶魔投过票。"
+  },
+  {
+    "id": "towncrier",
+    "name": "城镇公告员",
+    "edition": "snv",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 58,
+    "otherNightReminder": "点头告知是。摇头告知否。",
+    "reminders": [
+      "爪牙未提名",
+      "爪牙已提名"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你会得知在今天白天时是否有爪牙发起过提名。"
+  },
+  {
+    "id": "oracle",
+    "name": "神谕者",
+    "edition": "snv",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 59,
+    "otherNightReminder": "用手势比划已死亡的邪恶玩家的数量 (0，1，2等）。",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个夜晚*，你会得知有多少名死亡的玩家是邪恶的。"
+  },
+  {
+    "id": "savant",
+    "name": "博学者",
+    "edition": "snv",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个白天，你可以私下询问说书人以得知两条信息：一个是正确的，一个是错误的。"
+  },
+  {
+    "id": "seamstress",
+    "name": "女裁缝",
+    "edition": "snv",
+    "team": "townsfolk",
+    "firstNight": 43,
+    "firstNightReminder": "女裁缝可以选择两名玩家。要么点头代表是，要么摇头代表否。【放置提示标记】",
+    "otherNight": 60,
+    "otherNightReminder": "女裁缝可以选择两名玩家。要么点头代表是，要么摇头代表否。【放置提示标记】",
+    "reminders": [
+      "失去能力"
+    ],
+    "setup": false,
+    "ability": "每局游戏限一次，在夜晚时，你可以选择除你以外的两名玩家：你会得知他们是否为同一阵营。"
+  },
+  {
+    "id": "philosopher",
+    "name": "哲学家",
+    "edition": "snv",
+    "team": "townsfolk",
+    "firstNight": 2,
+    "firstNightReminder": "哲学家可以选择一个善良角色。如有需要，将哲学家角色标记更换为他所选的角色标记。【放置提示标记】",
+    "otherNight": 2,
+    "otherNightReminder": "哲学家可以选择一个善良角色。如有需要，将哲学家角色标记更换为他所选的角色标记。【放置提示标记】",
+    "reminders": [
+      "醉酒",
+      "是哲学家"
+    ],
+    "setup": false,
+    "ability": "每局游戏限一次，在夜晚时，你可以选择一个善良角色：你获得该角色的能力。如果这个角色在场，他醉酒。"
+  },
+  {
+    "id": "artist",
+    "name": "艺术家",
+    "edition": "snv",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "失去能力"
+    ],
+    "setup": false,
+    "ability": "每局游戏限一次，在白天时，你可以私下询问说书人一个是非问题，你会得知该问题的答案。"
+  },
+  {
+    "id": "juggler",
+    "name": "杂耍艺人",
+    "edition": "snv",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 61,
+    "otherNightReminder": "用手势比划等同于“猜测正确”提示标记的数量（0，1，2 等）。",
+    "reminders": [
+      "猜测正确"
+    ],
+    "setup": false,
+    "ability": "在你的首个白天，你可以公开猜测任意玩家的角色最多五次。在当晚，你会得知猜测正确的角色数量。"
+  },
+  {
+    "id": "sage",
+    "name": "贤者",
+    "edition": "snv",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 42,
+    "otherNightReminder": "如果贤者被恶魔杀死，唤醒贤者。指向两名玩家，其中一名是杀死贤者的恶魔。",
+    "reminders": [],
+    "setup": false,
+    "ability": "如果恶魔杀死了你，在当晚你会被唤醒并得知两名玩家，其中一名是杀死你的那个恶魔。"
+  },
+  {
+    "id": "mutant",
+    "name": "畸形秀演员",
+    "edition": "snv",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "如果你“疯狂”地证明自己是外来者，你可能被处决。"
+  },
+  {
+    "id": "sweetheart",
+    "name": "心上人",
+    "edition": "snv",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 41,
+    "otherNightReminder": "如果心上人死亡，你选择任一玩家醉酒，为他放置“醉酒”提示标记。【放置提示标记】",
+    "reminders": [
+      "醉酒"
+    ],
+    "setup": false,
+    "ability": "当你死亡时，会有一名玩家开始醉酒。"
+  },
+  {
+    "id": "barber",
+    "name": "理发师",
+    "edition": "snv",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 40,
+    "otherNightReminder": "在理发师死亡的夜晚，唤醒一名恶魔玩家。向他展示“该角色的能力对你生效”信息标记，理发师角色标记。如果恶魔指向两名玩家，交换那两名玩家的角色标记。然后分别单独唤醒两名被交换的玩家，并展示“你是”信息标记、新的角色标记，再让他们重新入睡。",
+    "reminders": [
+      "今晚理发"
+    ],
+    "setup": false,
+    "ability": "如果你死亡，在当晚恶魔可以选择两名玩家（不能选择其他恶魔）交换角色。"
+  },
+  {
+    "id": "klutz",
+    "name": "呆瓜",
+    "edition": "snv",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "当你得知你死亡时，你要公开选择一名存活的玩家：如果他是邪恶的，你的阵营落败。"
+  },
+  {
+    "id": "eviltwin",
+    "name": "镜像双子",
+    "edition": "snv",
+    "team": "minion",
+    "firstNight": 23,
+    "firstNightReminder": "同时唤醒两名双子。指向邪恶双子，并对善良双子展示邪恶双子的角色标记。指向善良双子，并对邪恶双子展示善良双子的角色标记。",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "对立双子"
+    ],
+    "setup": false,
+    "ability": "你与一名对立阵营的玩家互相知道对方是什么角色。如果其中善良玩家被处决，邪恶阵营获胜。如果你们都存活，善良阵营无法获胜。"
+  },
+  {
+    "id": "witch",
+    "name": "女巫",
+    "edition": "snv",
+    "team": "minion",
+    "firstNight": 24,
+    "firstNightReminder": "女巫选择一名玩家。【放置提示标记】",
+    "otherNight": 14,
+    "otherNightReminder": "女巫选择一名玩家。【放置提示标记】",
+    "reminders": [
+      "被诅咒"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，你要选择一名玩家：如果他明天白天发起提名，他死亡。如果只有三名存活的玩家，你失去此能力。"
+  },
+  {
+    "id": "cerenovus",
+    "name": "洗脑师",
+    "edition": "snv",
+    "team": "minion",
+    "firstNight": 25,
+    "firstNightReminder": "洗脑师指向一名玩家和角色列表上一个镇民或外来者图标。让洗脑师重新入睡。为这名玩家放置“疯狂”提示标记并唤醒这名玩家，依次向他展示“该角色的能力对你生效”信息标记、洗脑师的角色标记、他要疯狂证明的角色标记。",
+    "otherNight": 15,
+    "otherNightReminder": "洗脑师指向一名玩家和角色列表上一个镇民或外来者图标。让洗脑师重新入睡。为这名玩家放置“疯狂”提示标记并唤醒这名玩家，依次向他展示“该角色的能力对你生效”信息标记、洗脑师的角色标记、他要疯狂证明的角色标记。",
+    "reminders": [
+      "疯狂"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，你要选择一名玩家和一个善良角色。他明天白天和夜晚需要“疯狂”地证明自己是这个角色，不然他可能被处决。"
+  },
+  {
+    "id": "pithag",
+    "name": "麻脸巫婆",
+    "edition": "snv",
+    "team": "minion",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 16,
+    "otherNightReminder": "指向一名玩家和角色列表上的一个角色图标。让麻脸巫婆重新入睡。如果她选择的角色不在场，则唤醒所选玩家。依次向他展示“你是”信息标记、他的新角色标记。",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个夜晚*，你要选择一名玩家和一个角色，如果该角色不在场，他变成该角色。如果因此创造了一个恶魔，当晚的死亡由说书人决定。"
+  },
+  {
+    "id": "fanggu",
+    "name": "方古",
+    "edition": "snv",
+    "team": "demon",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 29,
+    "otherNightReminder": "方古选择一名玩家。 【放置提示标记】如果选中外来者（限一次）：方古重新入睡。用多出的方古标记替换他的角色标记，且他转为邪恶阵营。唤醒被选择的外来者。依次向他展示“你是”信息标记、向下的大拇指、方古角色标记。【放置提示标记】",
+    "reminders": [
+      "死亡",
+      "限一次"
+    ],
+    "setup": true,
+    "ability": "每个夜晚*，你要选择一名玩家：他死亡。被该能力杀死的外来者改为变成邪恶的方古且你代替他死亡，但每局游戏仅能成功转化一次。[+1外来者]"
+  },
+  {
+    "id": "vigormortis",
+    "name": "亡骨魔",
+    "edition": "snv",
+    "team": "demon",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 32,
+    "otherNightReminder": "亡骨魔选择一名玩家。 【放置提示标记】如果被选择的玩家是爪牙，距离爪牙顺时针或逆时针最近的镇民玩家中毒。【放置提示标记】 【放置提示标记】",
+    "reminders": [
+      "死亡",
+      "具有能力",
+      "中毒"
+    ],
+    "setup": true,
+    "ability": "每个夜晚*，你要选择一名玩家：他死亡。被你杀死的爪牙保留他的能力，且与他邻近的两名镇民之一中毒。[-1外来者]"
+  },
+  {
+    "id": "nodashii",
+    "name": "诺-达鲺",
+    "edition": "snv",
+    "team": "demon",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 30,
+    "otherNightReminder": "诺-达鲺选择一名玩家。【放置提示标记】",
+    "reminders": [
+      "死亡",
+      "中毒"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你要选择一名玩家：他死亡。与你邻近的两名镇民中毒。"
+  },
+  {
+    "id": "vortox",
+    "name": "涡流",
+    "edition": "snv",
+    "team": "demon",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 31,
+    "otherNightReminder": "涡流选择一名玩家。【放置提示标记】",
+    "reminders": [
+      "死亡"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你要选择一名玩家：他死亡。镇民玩家的能力都会产生错误信息。如果白天没人被处决，邪恶阵营获胜。"
+  },
+  {
+    "id": "barista",
+    "name": "咖啡师",
+    "edition": "snv",
+    "team": "traveler",
+    "firstNight": 1,
+    "firstNightReminder": "选择一名玩家，唤醒并告知他咖啡师的哪种能力效果对他生效。根据此效果触发能力结算（清醒且健康或行动两次）。",
+    "otherNight": 1,
+    "otherNightReminder": "选择一名玩家，唤醒并告知他咖啡师的哪种能力效果对他生效。根据此效果触发能力结算（清醒且健康或行动两次）。",
+    "reminders": [
+      "清醒且健康",
+      "Ability twice"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，直至下个黄昏，由说书人二选一：1）一名玩家解除并免受醉酒和中毒影响，且会得知正确信息；2）一名玩家的能力可以生效两次。该玩家会得知是哪个效果。"
+  },
+  {
+    "id": "harlot",
+    "name": "流莺",
+    "edition": "snv",
+    "team": "traveler",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 1,
+    "otherNightReminder": "让流莺指向任意一名玩家。让流莺重新入睡。唤醒被选中的玩家，对该玩家展示“该角色的能力对你生效”提示标记和流莺角色标记。该玩家需要通过点头表示是，摇头表示否。如果被选择的玩家点头了表示是，则唤醒流莺并向流莺展示被选择的玩家的角色标记。然后，你可能决定让两名玩家都死亡。",
+    "reminders": [
+      "死亡"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你要选择一名存活的玩家：如果他同意，你会得知他的角色，但是你们两个可能同时死亡。"
+  },
+  {
+    "id": "butcher",
+    "name": "屠夫",
+    "edition": "snv",
+    "team": "traveler",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个白天，首次处决后，你可以再次发起提名。"
+  },
+  {
+    "id": "bonecollector",
+    "name": "集骨者",
+    "edition": "snv",
+    "team": "traveler",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 1,
+    "otherNightReminder": "集骨者要么摇头表示不使用能力，或者是指向任何一名已死亡的玩家。如果集骨者指向了一名已死亡的玩家，被选中的玩家会重新获得其角色能力——用集骨者的“重获能力”提示标记标记该角色 【放置提示标记】。（可能需要在夜里唤醒该玩家，让其使用刚恢复的角色能力）。",
+    "reminders": [
+      "失去能力",
+      "具有能力"
+    ],
+    "setup": false,
+    "ability": "每局游戏限一次，在夜晚时*，你可以选择一名死亡的玩家：他重新获得能力直到下个黄昏。"
+  },
+  {
+    "id": "deviant",
+    "name": "怪咖",
+    "edition": "snv",
+    "team": "traveler",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "如果你表现得很有趣，当天你不能被流放。"
+  },
+  {
+    "id": "noble",
+    "name": "贵族",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 44,
+    "firstNightReminder": "指向三名标记有“得知”的玩家。",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "Seen"
+    ],
+    "setup": false,
+    "ability": "在你的首个夜晚，你会得知三名玩家：其中有且只有一名玩家是邪恶的。"
+  },
+  {
+    "id": "bountyhunter",
+    "name": "赏金猎人",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 46,
+    "firstNightReminder": "指向放置“得知”提示标记的玩家。",
+    "otherNight": 64,
+    "otherNightReminder": "如果放置“得知”的玩家在今天白天或当晚死亡，指向一名新的放置“得知”提示标记的玩家。",
+    "reminders": [
+      "Known"
+    ],
+    "setup": true,
+    "ability": "在你的首个夜晚，你会得知一名邪恶玩家。每当你得知的玩家死亡，你会在当晚得知另一名邪恶玩家。[会有一名镇民转变为邪恶阵营]"
+  },
+  {
+    "id": "pixie",
+    "name": "小精灵",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 29,
+    "firstNightReminder": "展示标记了“疯狂”的镇民角色标记。",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "疯狂",
+      "具有能力"
+    ],
+    "setup": false,
+    "ability": "在你的首个夜晚，你会得知一个在场的镇民角色。如果你“疯狂”地证明你是该角色，当他死亡时你获得该角色的能力。"
+  },
+  {
+    "id": "general",
+    "name": "将军",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 50,
+    "firstNightReminder": "给一个拇指的手势。",
+    "otherNight": 69,
+    "otherNightReminder": "给一个拇指的手势。",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个夜晚，你会得知说书人认为哪个阵营当前更有优势（善良/邪恶/均势）。"
+  },
+  {
+    "id": "preacher",
+    "name": "传教士",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 14,
+    "firstNightReminder": "传教士选择一名玩家。【放置提示标记】如果他选中一名爪牙，在那名爪牙的角色标记旁放置“失去能力”提示标记。让传教士重新入睡。如可能，则唤醒今晚被传教士选中的爪牙，向他展示“该角色的能力对你生效”信息标记以及传教士角色标记。",
+    "otherNight": 6,
+    "otherNightReminder": "传教士选择一名玩家。【放置提示标记】如果他选中一名爪牙，在那名爪牙的角色标记旁放置“失去能力”提示标记。让传教士重新入睡。如可能，则唤醒今晚被传教士选中的爪牙，向他展示“该角色的能力对你生效”信息标记以及传教士角色标记。",
+    "reminders": [
+      "At a sermon"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，你要选择一名玩家：如果你选中了爪牙，他会得知被传教士选中。所有被你选中的爪牙失去能力。"
+  },
+  {
+    "id": "king",
+    "name": "国王",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 10,
+    "firstNightReminder": "唤醒恶魔。对他展示“这名玩家是”信息标记，然后展示国王角色标记，然后指向角色为国王的玩家。",
+    "otherNight": 63,
+    "otherNightReminder": "当死亡玩家的数量大于或等于存活玩家的数量时，展示一个存活玩家的角色标记。",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个夜晚，如果死亡的玩家数量大于或等于存活的玩家数量，你会得知一个存活的角色。恶魔知道你是国王。"
+  },
+  {
+    "id": "balloonist",
+    "name": "气球驾驶员",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 45,
+    "firstNightReminder": "指向一名玩家。【放置提示标记】",
+    "otherNight": 62,
+    "otherNightReminder": "指向一名与之前角色类型不同的玩家。【放置提示标记】",
+    "reminders": [
+      "Seen Townsfolk",
+      "Seen Outsider",
+      "Seen Minion",
+      "Seen Demon",
+      "Seen Traveller"
+    ],
+    "setup": true,
+    "ability": "每个夜晚，你会得知一名与上个夜晚得知的玩家角色类型不同的玩家。[+0~1外来者]"
+  },
+  {
+    "id": "cultleader",
+    "name": "异教领袖",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 48,
+    "firstNightReminder": "如果异教领袖的阵营发生了改变，对他展示“你是”信息标记，然后用大拇指朝向对应的方向来告诉他当前的阵营。",
+    "otherNight": 66,
+    "otherNightReminder": "如果异教领袖的阵营发生了改变，对他展示“你是”信息标记，然后用大拇指朝向对应的方向来告诉他当前的阵营。",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个夜晚，你会转变为与你邻近的一名存活的玩家的阵营。每个白天，你可以提议所有玩家加入你的教派，如果所有善良玩家同意加入，你的阵营获胜。"
+  },
+  {
+    "id": "lycanthrope",
+    "name": "半兽人",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 22,
+    "otherNightReminder": "半兽人选择一名玩家。【放置提示标记】",
+    "reminders": [
+      "死亡"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你要选择一名存活玩家：如果他是善良的，他死亡，并且当晚恶魔不会造成死亡。会有一名善良玩家始终被当作邪恶阵营。"
+  },
+  {
+    "id": "amnesiac",
+    "name": "失忆者",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 32,
+    "firstNightReminder": "在需要的时候将他唤醒，在需要的时候提示他选择玩家，或者进行任何其他恰当的操作。",
+    "otherNight": 47,
+    "otherNightReminder": "在需要的时候将他唤醒，在需要的时候提示他选择玩家，或者进行任何其他恰当的操作。",
+    "reminders": [
+      "?"
+    ],
+    "setup": false,
+    "ability": "你不知道你的能力是什么。每个白天你可以找说书人猜测一次，你会得知你的猜测有多准确。"
+  },
+  {
+    "id": "nightwatchman",
+    "name": "守夜人",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 47,
+    "firstNightReminder": "守夜人可以选择一名玩家。【放置提示标记】让他重新入睡，并唤醒被他选择的玩家，对其展示“该角色的能力对你生效”提示标记，守夜人的角色标记，然后指向守夜人玩家。",
+    "otherNight": 65,
+    "otherNightReminder": "守夜人可以选择一名玩家。【放置提示标记】让他重新入睡，并唤醒被他选择的玩家，对其展示“该角色的能力对你生效”提示标记，守夜人的角色标记，然后指向守夜人玩家。",
+    "reminders": [
+      "失去能力"
+    ],
+    "setup": false,
+    "ability": "每局游戏限一次，在夜晚时，你可以选择一名玩家：他会得知你是守夜人。"
+  },
+  {
+    "id": "engineer",
+    "name": "工程师",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 13,
+    "firstNightReminder": "工程师可以选择爪牙或者恶魔角色。 【放置提示标记】如果他使用能力，让工程师重新入睡。分别依次唤醒每个角色发生变化的邪恶玩家，对其展示“你是”信息标记，和他当前的角色标记，然后再让他重新入睡，重复步骤直到所有受到影响的邪恶玩家均因此被唤醒。",
+    "otherNight": 5,
+    "otherNightReminder": "工程师可以选择爪牙或者恶魔角色。 【放置提示标记】如果他使用能力，让工程师重新入睡。分别依次唤醒每个角色发生变化的邪恶玩家，对其展示“你是”信息标记，和他当前的角色标记，然后再让他重新入睡，重复步骤直到所有受到影响的邪恶玩家均因此被唤醒。",
+    "reminders": [
+      "失去能力"
+    ],
+    "setup": false,
+    "ability": "每局游戏限一次，在夜晚时，你可以选择让恶魔变成你选择的恶魔角色，或让所有爪牙变成你选择的爪牙角色。"
+  },
+  {
+    "id": "fisherman",
+    "name": "渔夫",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "失去能力"
+    ],
+    "setup": false,
+    "ability": "每局游戏限一次，在白天时，你可以让说书人给你一些能帮助你的阵营获胜的建议。"
+  },
+  {
+    "id": "huntsman",
+    "name": "巡山人",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 30,
+    "firstNightReminder": "巡山人可以选择一名玩家。【放置提示标记】如果他选中了落难少女，让巡山人重新入睡。唤醒落难少女，对她展示“你是”信息标记和一个不在场的镇民角色标记。",
+    "otherNight": 45,
+    "otherNightReminder": "巡山人可以选择一名玩家。【放置提示标记】如果他选中了落难少女，让巡山人重新入睡。唤醒落难少女，对她展示“你是”信息标记和一个不在场的镇民角色标记。",
+    "reminders": [
+      "失去能力"
+    ],
+    "setup": true,
+    "ability": "每局游戏限一次，在夜晚时，你可以选择一名存活的玩家：如果你选中了落难少女，她会变成一个不在场的镇民角色。[+落难少女]"
+  },
+  {
+    "id": "alchemist",
+    "name": "炼金术士",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 3,
+    "firstNightReminder": "展示“你是”信息标记，然后展示一个爪牙的角色标记。",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "remindersGlobal": [
+      "是炼金术士"
+    ],
+    "setup": false,
+    "ability": "你拥有一个爪牙角色的能力。当你使用能力时，说书人可能会要求你更换选择。"
+  },
+  {
+    "id": "farmer",
+    "name": "农夫",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 48,
+    "otherNightReminder": "如果农夫在夜晚死亡，唤醒一名存活的善良玩家。对他展示“你是”信息标记和农夫角色标记，然后让他重新入睡。用农夫角色标记替换他此前的角色标记。",
+    "reminders": [],
+    "setup": false,
+    "ability": "当你在夜晚死亡时，一名存活的善良玩家会变成农夫。"
+  },
+  {
+    "id": "magician",
+    "name": "魔术师",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 5,
+    "firstNightReminder": "唤醒所有爪牙。对他们展示“他是恶魔”信息标记，然后指向恶魔与魔术师。让这些爪牙重新入睡。唤醒恶魔。对他展示“他们是你的爪牙”信息标记，然后指向所有爪牙与魔术师。对他展示“这些角色不在场”信息标记，然后展示三个善良角色标记。让恶魔重新入睡。",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "恶魔会以为你是爪牙。爪牙会以为你是恶魔。"
+  },
+  {
+    "id": "choirboy",
+    "name": "唱诗男孩",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 44,
+    "otherNightReminder": "如果恶魔杀死了国王，指向一名恶魔玩家。",
+    "reminders": [],
+    "setup": true,
+    "ability": "如果恶魔杀死了国王，你会得知哪名玩家是恶魔。[+国王]"
+  },
+  {
+    "id": "poppygrower",
+    "name": "罂粟种植者",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 4,
+    "firstNightReminder": "不要进行“爪牙信息”和“恶魔信息”步骤。唤醒恶魔，对他展示“这些角色不在场”信息标记以及三个不在场的善良角色标记。",
+    "otherNight": 3,
+    "otherNightReminder": "如果罂粟种植者在今天白天或当晚死亡，唤醒爪牙并让他们通过眼神接触来互认。对他们展示“他是恶魔”信息标记，然后指向恶魔玩家。让这些爪牙重新入睡。随后唤醒恶魔，对他展示“他们是你的爪牙”信息标记，然后指向所有爪牙。让恶魔重新入睡。",
+    "reminders": [
+      "唤醒邪恶"
+    ],
+    "setup": false,
+    "ability": "爪牙和恶魔互相不认识。如果你死亡，当晚他们会互相认识。"
+  },
+  {
+    "id": "atheist",
+    "name": "无神论者",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": true,
+    "ability": "说书人可以打破游戏规则，如果说书人被处决，善良阵营获胜，即使你已死亡。[无邪恶角色在场]"
+  },
+  {
+    "id": "cannibal",
+    "name": "食人族",
+    "edition": "",
+    "team": "townsfolk",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "中毒",
+      "死于今日"
+    ],
+    "setup": false,
+    "ability": "你拥有上个死于处决的玩家的能力。如果该玩家属于邪恶阵营，你中毒直到下个善良玩家死于处决。"
+  },
+  {
+    "id": "snitch",
+    "name": "告密者",
+    "edition": "",
+    "team": "outsider",
+    "firstNight": 7,
+    "firstNightReminder": "唤醒一名爪牙。对他展示“这些角色不在场”信息标记，然后对他展示三个不在场的善良角色标记。让这名爪牙重新入睡。重复此流程，直到所有爪牙都得知了三个不在场角色。",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "爪牙会在其首个夜晚得知三个伪装。"
+  },
+  {
+    "id": "acrobat",
+    "name": "杂技演员",
+    "edition": "",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 39,
+    "otherNightReminder": "杂技演员选择一名玩家。【放置提示标记】",
+    "reminders": [
+      "死亡"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你要选择一名玩家：如果当晚他醉酒或中毒，你死亡。"
+  },
+  {
+    "id": "puzzlemaster",
+    "name": "解谜大师",
+    "edition": "",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "醉酒",
+      "已被猜测"
+    ],
+    "setup": false,
+    "ability": "一名玩家醉酒，即使你已死亡。每局游戏限一次，你可以猜测谁是那个醉酒的玩家，如果猜对了，你会得知谁是恶魔，但如果猜错了，你会得知错误的“谁是恶魔”信息。"
+  },
+  {
+    "id": "heretic",
+    "name": "异端分子",
+    "edition": "",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "对调胜负结果，即使你已死亡。"
+  },
+  {
+    "id": "damsel",
+    "name": "落难少女",
+    "edition": "",
+    "team": "outsider",
+    "firstNight": 31,
+    "firstNightReminder": "如果巡山人选中了落难少女，那么唤醒落难少女，对她展示“你是”信息标记和一个不在场的镇民角色标记.",
+    "otherNight": 46,
+    "otherNightReminder": "如果巡山人选中了落难少女，那么唤醒落难少女，对她展示“你是”信息标记和一个不在场的镇民角色标记.",
+    "reminders": [
+      "已被猜测"
+    ],
+    "setup": false,
+    "ability": "所有爪牙都知道落难少女在场。每局游戏限一次，任意爪牙可以公开猜测你是落难少女，如果猜对，你的阵营落败。"
+  },
+  {
+    "id": "golem",
+    "name": "魔像",
+    "edition": "",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "Can not nominate"
+    ],
+    "setup": false,
+    "ability": "每局游戏你只能发起提名一次。当你发起提名时，如果被你提名的玩家不是恶魔，他死亡。"
+  },
+  {
+    "id": "politician",
+    "name": "政客",
+    "edition": "",
+    "team": "outsider",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "如果你是对你的阵营落败负最大责任的人，你转变阵营并获胜，即使你已死亡。"
+  },
+  {
+    "id": "widow",
+    "name": "寡妇",
+    "edition": "",
+    "team": "minion",
+    "firstNight": 18,
+    "firstNightReminder": "唤醒寡妇并对她展示魔典。她可以按照自己意愿的时长来查看魔典。随后，让寡妇选择一名玩家。【放置提示标记】",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "中毒"
+    ],
+    "remindersGlobal": [
+      "Knows"
+    ],
+    "setup": false,
+    "ability": "在你的首个夜晚，你能查看魔典并选择一名玩家：他中毒。随后，始终会有一名善良玩家知道寡妇在场。"
+  },
+  {
+    "id": "fearmonger",
+    "name": "恐惧之灵",
+    "edition": "",
+    "team": "minion",
+    "firstNight": 26,
+    "firstNightReminder": "恐惧之灵选择一名玩家。reminder:宣布“恐惧之灵选择了一名玩家”。",
+    "otherNight": 17,
+    "otherNightReminder": "恐惧之灵选择一名玩家。reminder:如果恐惧之灵此次选择的玩家在选择前没有放置“恐惧”提示标记，则宣布“恐惧之灵选择了一名玩家”。",
+    "reminders": [
+      "恐惧"
+    ],
+    "setup": false,
+    "ability": "每个夜晚，你要选择一名玩家：如果你提名他且他被处决，他的阵营落败。当你首次选择或更换目标时，所有玩家都会得知你选择了新的玩家。"
+  },
+  {
+    "id": "psychopath",
+    "name": "精神病患者",
+    "edition": "",
+    "team": "minion",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个白天，在提名开始前，你可以公开选择一名玩家：他死亡。如果你被处决，提名你的玩家需要和你猜拳，只有你输了你才会死亡。"
+  },
+  {
+    "id": "goblin",
+    "name": "哥布林",
+    "edition": "",
+    "team": "minion",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [
+      "已宣称"
+    ],
+    "setup": false,
+    "ability": "如果你在被提名后公开声明自己是哥布林且在那个白天被处决，你的阵营获胜。"
+  },
+  {
+    "id": "mephit",
+    "name": "Mephit",
+    "edition": "",
+    "team": "minion",
+    "firstNight": 27,
+    "firstNightReminder": "Show the Mephit their secret word.",
+    "otherNight": 18,
+    "otherNightReminder": "Wake the 1st good player that said the Mephit's secret word and show them the 'You are' card and the thumbs down evil signal.",
+    "reminders": [
+      "Turns evil",
+      "No ability"
+    ],
+    "setup": false,
+    "ability": "You start knowing a secret word. The 1st good player to say this word becomes evil that night."
+  },
+  {
+    "id": "mezepheles",
+    "name": "灵言师",
+    "edition": "",
+    "team": "minion",
+    "firstNight": 27,
+    "firstNightReminder": "展示写下的词语。",
+    "otherNight": 18,
+    "otherNightReminder": "如果有玩家被标记了“转为邪恶”提示标记，将他唤醒。对他展示“你是”信息标记和朝下的大拇指。灵言师失去能力。【放置提示标记】",
+    "reminders": [
+      "转为邪恶",
+      "失去能力"
+    ],
+    "setup": false,
+    "ability": "在你的首个夜晚，你会得知一个关键词。首个说出该关键词的善良玩家会在当晚转变为邪恶阵营。"
+  },
+  {
+    "id": "marionette",
+    "name": "提线木偶",
+    "edition": "",
+    "team": "minion",
+    "firstNight": 12,
+    "firstNightReminder": "唤醒恶魔，指向标记了“是提线木偶”的玩家，对恶魔展示提线木偶角色标记。",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "remindersGlobal": [
+      "是提线木偶"
+    ],
+    "setup": true,
+    "ability": "你以为你是一个善良角色，但其实你不是。恶魔会知道你是提线木偶。[提线木偶会与恶魔邻座]"
+  },
+  {
+    "id": "boomdandy",
+    "name": "炸弹人",
+    "edition": "",
+    "team": "minion",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "如果你被处决，除三名玩家以外的其他所有玩家均会死亡。倒数十声后，被最多玩家手指指着的玩家死亡。"
+  },
+  {
+    "id": "lilmonsta",
+    "name": "小怪宝",
+    "edition": "",
+    "team": "demon",
+    "firstNight": 15,
+    "firstNightReminder": "唤醒所有爪牙玩家。遵从他们的决定由谁来照看小怪宝 【放置提示标记】。",
+    "otherNight": 35,
+    "otherNightReminder": "唤醒所有爪牙玩家。遵从他们的决定由谁来照看小怪宝。【放置提示标记】 一名玩家可能死亡。【放置提示标记】",
+    "reminders": [],
+    "remindersGlobal": [
+      "是恶魔",
+      "死亡"
+    ],
+    "setup": true,
+    "ability": "每个夜晚，所有爪牙要秘密决定由哪名玩家来照看小怪宝并且“是恶魔”。每个夜晚*，可能会有一名玩家死亡。[+1爪牙]"
+  },
+  {
+    "id": "lleech",
+    "name": "痢蛭",
+    "edition": "",
+    "team": "demon",
+    "firstNight": 16,
+    "firstNightReminder": "痢蛭选择一名玩家。 【放置提示标记】",
+    "otherNight": 34,
+    "otherNightReminder": "痢蛭选择一名玩家。 【放置提示标记】",
+    "reminders": [
+      "死亡",
+      "中毒"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你要选择一名玩家：他死亡。在你的首个夜晚，你要选择一名存活的玩家：他中毒，只有当他处于死亡状态时你才会立即死亡。"
+  },
+  {
+    "id": "alhadikhia",
+    "name": "哈迪寂亚",
+    "edition": "",
+    "team": "demon",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 33,
+    "otherNightReminder": "哈迪寂亚选择三名玩家。【放置提示标记】 【放置提示标记】 【放置提示标记】唤醒标记1号的玩家，然后对所有玩家宣布“哈迪寂亚选择了某某某”（玩家的名字），然后询问“你是否想要活着？”那名玩家需要给出自己的选择：点头代表活着，摇头代表死去。让那名玩家重新入睡，然后添加或移除该玩家的帷幕标记。分别为2号和3号玩家进行同样的结算。如果在结算完这三名玩家的选择后，这三名玩家全部处于存活状态，那么在这些玩家的角色标记上放置帷幕标记。他们现在都死亡。",
+    "reminders": [
+      "1",
+      "2",
+      "3",
+      "Chose death",
+      "Chose life"
+    ],
+    "setup": false,
+    "ability": "每个夜晚*，你可以选择三名玩家（所有玩家都会得知你选了谁）：他们分别秘密决定自己的生死，然后如果他们都存活则都死亡。"
+  },
+  {
+    "id": "legion",
+    "name": "军团",
+    "edition": "",
+    "team": "demon",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 23,
+    "otherNightReminder": "一名玩家可能死亡。【放置提示标记】",
+    "reminders": [
+      "死亡",
+      "即将被处决"
+    ],
+    "setup": true,
+    "ability": "每个夜晚*，可能有一名玩家死亡。如果一项提名只有邪恶玩家投票，投票无效。你也会被当作是爪牙。[多数玩家为军团]"
+  },
+  {
+    "id": "leviathan",
+    "name": "利维坦",
+    "edition": "",
+    "team": "demon",
+    "firstNight": 54,
+    "firstNightReminder": "宣布利维坦在场。将“第一天”提示标记放置在利维坦的角色标记旁。【放置提示标记】",
+    "otherNight": 73,
+    "otherNightReminder": "替换利维坦的提示标记 【放置提示标记】 。你可以宣告“利维坦在场”。",
+    "reminders": [
+      "第一天",
+      "第二天",
+      "第三天",
+      "第四天",
+      "第五天",
+      "善良被处决"
+    ],
+    "setup": false,
+    "ability": "如果多于一名善良玩家被处决，邪恶阵营获胜。所有玩家都知道利维坦在场。在第五个白天结束时，邪恶阵营获胜。"
+  },
+  {
+    "id": "riot",
+    "name": "暴乱",
+    "edition": "",
+    "team": "demon",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": true,
+    "ability": "在第三个白天，所有爪牙会变成暴乱，当天被提名的玩家会立即死亡且必须再次提名一名存活的玩家。"
+  },
+  {
+    "id": "gangster",
+    "name": "黑帮",
+    "edition": "",
+    "team": "traveler",
+    "firstNight": 0,
+    "firstNightReminder": "",
+    "otherNight": 0,
+    "otherNightReminder": "",
+    "reminders": [],
+    "setup": false,
+    "ability": "每个白天限一次，你可以杀死与你邻近的两名存活的玩家中的一名，但需要另一边那个存活的玩家同意。"
+  }
+]
